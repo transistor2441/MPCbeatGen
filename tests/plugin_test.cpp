@@ -110,7 +110,7 @@ int main()
         // Style and Category follow each other
         k.set(pCategory, kDnb); wait(60); check(kStyles[k.p.getInt(pStyle)].cat == kDnb, "Category sets the style");
         k.set(pStyle, 0); wait(60); check(k.p.getInt(pCategory) == kTechno, "Style sets the category");
-        k.set(pExport, 1); wait(300); std::string msg; k.p.formatValue(pMessage, 0, msg); std::printf("export: %s\n", msg.c_str()); check(msg.rfind("Saved", 0) == 0, "export");
+        k.run(0.1, false); k.set(pExport, 1); wait(300); std::string msg; k.p.formatValue(pMessage, 0, msg); std::printf("export: %s\n", msg.c_str()); check(msg.rfind("Saved", 0) == 0, "export");
     }
     {   // In real time, through the MIDI thread: spacing, and no note left on
         void* lib = dlopen("libasound.so.2", RTLD_NOW); int* count = lib ? (int*)dlsym(lib, "fake_count") : nullptr; Rec* log = lib ? (Rec*)dlsym(lib, "fake_log") : nullptr;

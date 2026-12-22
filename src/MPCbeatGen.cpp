@@ -129,6 +129,7 @@ public:
     void process(mpc::ProcessContext& ctx) override
     {
         const int n = ctx.numFrames;
+        alive_.store(true, std::memory_order_relaxed);
         for (int c = 0; c < ctx.numOutputs; ++c)                 // the sound goes through as it came
             if (c < ctx.numInputs && ctx.inputs[c] && ctx.outputs[c] && ctx.inputs[c] != ctx.outputs[c]) std::memcpy(ctx.outputs[c], ctx.inputs[c], sizeof(float) * (size_t)n);
 
@@ -373,7 +374,7 @@ private:
                 say(done ? "Undone (" + std::to_string(left) + " left)" : "Nothing to undo");
                 break;
             }
-            case pExport: exportMidi(); break;
+            case pExport: if (alive_.load()) exportMidi(); break;    // not while a tool only probes the parameters
             case pApplyMap:
                 for (int p = 0; p < kPads; ++p)
                 {
@@ -545,7 +546,7 @@ private:
     std::vector<Bank> banks_;
     std::atomic<int> current_{0}, genStyle_{0}, showSection_{kSections}, showStep_{-1};
     std::atomic<float> bpm_{120.0f};
-    std::atomic<bool> running_{false};
+    std::atomic<bool> running_{false}, alive_{false};            // alive_: the host has played at least one block
     std::atomic<int> presses_[kNumButtons] = {};
     std::atomic<bool> wasDown_[kNumButtons] = {};
     std::mutex lock_;                                            // banks_ (writing), undo_, message_; never taken by the audio thread
