@@ -1,0 +1,9282 @@
+{
+"pageData":{
+"version":1,
+"componentDefinitions":{
+"version":2,
+"importFiles":[],
+"localComponentDefinitions":[{
+"key":"sliderWithFocus",
+"value":{
+"version":2,
+"actions":[{
+"version":1,
+"onAction":"Mouse Down",
+"handler":"Q-Link",
+"handleName":"Data",
+"additionalData":""},{
+"version":1,
+"onAction":"Double Click",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"},{
+"version":1,
+"onAction":"Enter Pressed",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"}],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"00000000",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"00000000",
+"image":""}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"focus",
+"type":"Focus",
+"data":{
+"version":1,
+"backgroundColour":"19ffffff",
+"outlineColour":"ffd31145",
+"backgroundInset":4.0,
+"outlineThickness":1.0}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"WhenFocussed",
+"boundsType":"Absolute",
+"bounds":"0 0 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"slider",
+"type":"Slider",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"15 15 248 77"}}]}},{
+"key":"knobBi",
+"value":{
+"version":2,
+"actions":[{
+"version":1,
+"onAction":"Mouse Down",
+"handler":"Q-Link",
+"handleName":"Data",
+"additionalData":""},{
+"version":1,
+"onAction":"Double Click",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay bipolar"},{
+"version":1,
+"onAction":"Enter Pressed",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay bipolar"}],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"00000000",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"00000000",
+"image":""}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"focus",
+"type":"Focus",
+"data":{
+"version":1,
+"backgroundColour":"19ffffff",
+"outlineColour":"ffd31145",
+"backgroundInset":4.0,
+"outlineThickness":1.0}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"WhenFocussed",
+"boundsType":"Absolute",
+"bounds":"0 0 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"knob",
+"type":"Knob",
+"data":{
+"version":2,
+"knobType":"FilmStrip",
+"filmStrip":"knob_bi.png",
+"numFrames":127,
+"invert":false,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"8 8 90 90"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ff9a9a9e",
+"justification":"left",
+"case":"Original"},
+"type":"Name",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"110 12 156 36"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"value",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffffffff",
+"justification":"left",
+"case":"Original"},
+"type":"Value",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"110 52 156 42"}}]}},{
+"key":"knobUni",
+"value":{
+"version":2,
+"actions":[{
+"version":1,
+"onAction":"Mouse Down",
+"handler":"Q-Link",
+"handleName":"Data",
+"additionalData":""},{
+"version":1,
+"onAction":"Double Click",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"},{
+"version":1,
+"onAction":"Enter Pressed",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"}],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"00000000",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"00000000",
+"image":""}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"focus",
+"type":"Focus",
+"data":{
+"version":1,
+"backgroundColour":"19ffffff",
+"outlineColour":"ffd31145",
+"backgroundInset":4.0,
+"outlineThickness":1.0}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"WhenFocussed",
+"boundsType":"Absolute",
+"bounds":"0 0 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"knob",
+"type":"Knob",
+"data":{
+"version":2,
+"knobType":"FilmStrip",
+"filmStrip":"knob_uni.png",
+"numFrames":127,
+"invert":false,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"8 8 90 90"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ff9a9a9e",
+"justification":"left",
+"case":"Original"},
+"type":"Name",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"110 12 156 36"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"value",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffffffff",
+"justification":"left",
+"case":"Original"},
+"type":"Value",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"110 52 156 42"}}]}},{
+"key":"radio3",
+"value":{
+"version":2,
+"actions":[{
+"version":1,
+"onAction":"Mouse Down",
+"handler":"Q-Link",
+"handleName":"Data",
+"additionalData":""},{
+"version":1,
+"onAction":"Enter Pressed",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"}],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"00000000",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"00000000",
+"image":""}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"focus",
+"type":"Focus",
+"data":{
+"version":1,
+"backgroundColour":"19ffffff",
+"outlineColour":"ffd31145",
+"backgroundInset":4.0,
+"outlineThickness":1.0}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"WhenFocussed",
+"boundsType":"Absolute",
+"bounds":"0 0 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":24.0},
+"colour":"ff9a9a9e",
+"justification":"left",
+"case":"Original"},
+"type":"Name",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"15 4 248 34"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"seg 0",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"seg3_on.png",
+"offImage":"seg3_off.png",
+"buttonId":0,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"15 44 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"seg 1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"seg3_on.png",
+"offImage":"seg3_off.png",
+"buttonId":1,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"100 44 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"seg 2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"seg3_on.png",
+"offImage":"seg3_off.png",
+"buttonId":2,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"185 44 77 56"}}]}},{
+"key":"toggle",
+"value":{
+"version":2,
+"actions":[{
+"version":1,
+"onAction":"Mouse Down",
+"handler":"Q-Link",
+"handleName":"Data",
+"additionalData":""},{
+"version":1,
+"onAction":"Enter Pressed",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"}],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"00000000",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"00000000",
+"image":""}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"focus",
+"type":"Focus",
+"data":{
+"version":1,
+"backgroundColour":"19ffffff",
+"outlineColour":"ffd31145",
+"backgroundInset":4.0,
+"outlineThickness":1.0}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"WhenFocussed",
+"boundsType":"Absolute",
+"bounds":"0 0 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ff9a9a9e",
+"justification":"left",
+"case":"Original"},
+"type":"Name",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"15 12 170 36"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"value",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffffffff",
+"justification":"left",
+"case":"Original"},
+"type":"Value",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"15 52 170 42"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"toggle",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"toggle_on.png",
+"offImage":"toggle_off.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"186 20 84 68"}}]}},{
+"key":"radio2",
+"value":{
+"version":2,
+"actions":[{
+"version":1,
+"onAction":"Mouse Down",
+"handler":"Q-Link",
+"handleName":"Data",
+"additionalData":""},{
+"version":1,
+"onAction":"Enter Pressed",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"}],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"00000000",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"00000000",
+"image":""}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"focus",
+"type":"Focus",
+"data":{
+"version":1,
+"backgroundColour":"19ffffff",
+"outlineColour":"ffd31145",
+"backgroundInset":4.0,
+"outlineThickness":1.0}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"WhenFocussed",
+"boundsType":"Absolute",
+"bounds":"0 0 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":24.0},
+"colour":"ff9a9a9e",
+"justification":"left",
+"case":"Original"},
+"type":"Name",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"15 4 248 34"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"seg 0",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"seg2_on.png",
+"offImage":"seg2_off.png",
+"buttonId":0,
+"numButtonsInGroup":2,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"15 44 120 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"seg 1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"seg2_on.png",
+"offImage":"seg2_off.png",
+"buttonId":1,
+"numButtonsInGroup":2,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"143 44 120 56"}}]}},{
+"key":"knob overlay",
+"value":{
+"version":2,
+"actions":[],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":""}},
+"ignoreMousePresses":true,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"overlay",
+"type":"KnobOverlay",
+"data":{
+"version":2,
+"version":1,
+"actions":[{
+"version":1,
+"onAction":"Focus Lost",
+"handler":"Focus Lost",
+"handleName":"Focus Lost",
+"additionalData":""}],
+"overlayType":"Knob With Header",
+"scaleType":"Linear",
+"polarityType":"Unipolar",
+"showMinusSign":true,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"0 0 1280 800"}}]}},{
+"key":"knob overlay bipolar",
+"value":{
+"version":2,
+"actions":[],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":""}},
+"ignoreMousePresses":true,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"overlay",
+"type":"KnobOverlay",
+"data":{
+"version":2,
+"version":1,
+"actions":[{
+"version":1,
+"onAction":"Focus Lost",
+"handler":"Focus Lost",
+"handleName":"Focus Lost",
+"additionalData":""}],
+"overlayType":"Knob With Header",
+"scaleType":"Linear",
+"polarityType":"Bipolar",
+"showMinusSign":true,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"0 0 1280 800"}}]}},{
+"key":"menu overlay",
+"value":{
+"version":2,
+"actions":[],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":""}},
+"ignoreMousePresses":true,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"overlay",
+"type":"MenuOverlay",
+"data":{
+"version":1,
+"version":1,
+"actions":[{
+"version":1,
+"onAction":"Focus Lost",
+"handler":"Focus Lost",
+"handleName":"Focus Lost",
+"additionalData":""}],
+"withNumbers":false,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"0 0 1280 800"}}]}},{
+"key":"bgStyle",
+"value":{
+"version":2,
+"actions":[{
+"version":1,
+"onAction":"Mouse Down",
+"handler":"Q-Link",
+"handleName":"Data",
+"additionalData":""},{
+"version":1,
+"onAction":"Double Click",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"},{
+"version":1,
+"onAction":"Enter Pressed",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"}],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"0",
+"image":"Invalid"},
+"unfocussed":{
+"version":1,
+"colour":"0",
+"image":"Invalid"}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"focus",
+"type":"Focus",
+"data":{
+"version":1,
+"backgroundColour":"19ffffff",
+"outlineColour":"ffd31145",
+"backgroundInset":2.0,
+"outlineThickness":2.0}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"WhenFocussed",
+"boundsType":"Absolute",
+"bounds":"0 0 324 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"value",
+"type":"Knob",
+"data":{
+"version":4,
+"knobType":"ValueSlider",
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":34.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"dragOrientation":"Vertical",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"2 0 320 52"}}]}},{
+"key":"bgInst",
+"value":{
+"version":2,
+"actions":[{
+"version":1,
+"onAction":"Mouse Down",
+"handler":"Q-Link",
+"handleName":"Data",
+"additionalData":""},{
+"version":1,
+"onAction":"Double Click",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"},{
+"version":1,
+"onAction":"Enter Pressed",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"}],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"0",
+"image":"Invalid"},
+"unfocussed":{
+"version":1,
+"colour":"0",
+"image":"Invalid"}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"focus",
+"type":"Focus",
+"data":{
+"version":1,
+"backgroundColour":"19ffffff",
+"outlineColour":"ffd31145",
+"backgroundInset":2.0,
+"outlineThickness":2.0}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"WhenFocussed",
+"boundsType":"Absolute",
+"bounds":"0 0 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"value",
+"type":"Knob",
+"data":{
+"version":4,
+"knobType":"ValueSlider",
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":32.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"dragOrientation":"Vertical",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"2 0 169 48"}}]}},{
+"key":"bgNote",
+"value":{
+"version":2,
+"actions":[{
+"version":1,
+"onAction":"Mouse Down",
+"handler":"Q-Link",
+"handleName":"Data",
+"additionalData":""},{
+"version":1,
+"onAction":"Double Click",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"},{
+"version":1,
+"onAction":"Enter Pressed",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"}],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"0",
+"image":"Invalid"},
+"unfocussed":{
+"version":1,
+"colour":"0",
+"image":"Invalid"}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"focus",
+"type":"Focus",
+"data":{
+"version":1,
+"backgroundColour":"19ffffff",
+"outlineColour":"ffd31145",
+"backgroundInset":2.0,
+"outlineThickness":2.0}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"WhenFocussed",
+"boundsType":"Absolute",
+"bounds":"0 0 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"value",
+"type":"Knob",
+"data":{
+"version":4,
+"knobType":"ValueSlider",
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":36.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"dragOrientation":"Vertical",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"2 0 164 60"}}]}},{
+"key":"bgChan",
+"value":{
+"version":2,
+"actions":[{
+"version":1,
+"onAction":"Mouse Down",
+"handler":"Q-Link",
+"handleName":"Data",
+"additionalData":""},{
+"version":1,
+"onAction":"Double Click",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"},{
+"version":1,
+"onAction":"Enter Pressed",
+"handler":"Show Overlay",
+"handleName":"Data",
+"additionalData":"knob overlay"}],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"0",
+"image":"Invalid"},
+"unfocussed":{
+"version":1,
+"colour":"0",
+"image":"Invalid"}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"focus",
+"type":"Focus",
+"data":{
+"version":1,
+"backgroundColour":"19ffffff",
+"outlineColour":"ffd31145",
+"backgroundInset":2.0,
+"outlineThickness":2.0}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"WhenFocussed",
+"boundsType":"Absolute",
+"bounds":"0 0 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"value",
+"type":"Knob",
+"data":{
+"version":4,
+"knobType":"ValueSlider",
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":34.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"dragOrientation":"Vertical",
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"2 0 108 60"}}]}}]},
+"replacementStrings":[{
+"key":"Parameter 6",
+"value":["1","2","4"]},{
+"key":"Parameter 7",
+"value":["Style 50 %","50 %","51 %","52 %","53 %","54 %","55 %","56 %","57 %","58 %","59 %","60 %","61 %","62 %","63 %","64 %","65 %","66 %","67 %","68 %","69 %","70 %","71 %","72 %","73 %","74 %","75 %"]},{
+"key":"Parameter 9",
+"value":["0 ms","1 ms","2 ms","3 ms","4 ms","5 ms","6 ms","7 ms","8 ms","9 ms","10 ms","11 ms","12 ms","13 ms","14 ms","15 ms","16 ms","17 ms","18 ms","19 ms","20 ms"]},{
+"key":"Parameter 11",
+"value":["MAIN","VAR1","VAR2","BREAK1","BREAK2","FILL1","FILL2"]},{
+"key":"Parameter 12",
+"value":["Now","Beat","Bar"]},{
+"key":"Parameter 13",
+"value":["Off","2 bars","4 bars","8 bars","16 bars"]},{
+"key":"Parameter 14",
+"value":["FILL1","FILL2","Both"]},{
+"key":"Parameter 15",
+"value":["Off","On"]},{
+"key":"Parameter 16",
+"value":["0 ms","1 ms","2 ms","3 ms","4 ms","5 ms","6 ms","7 ms","8 ms","9 ms","10 ms","11 ms","12 ms","13 ms","14 ms","15 ms","16 ms","17 ms","18 ms","19 ms","20 ms","21 ms","22 ms","23 ms","24 ms","25 ms","26 ms","27 ms","28 ms","29 ms","30 ms"]},{
+"key":"Parameter 17",
+"value":["Grid","Swing"]},{
+"key":"Parameter 18",
+"value":["MPCtakt","GM Drums","From C1","Channels"]},{
+"key":"Parameter 1",
+"value":["Techno","House","Trance","Hard","Drum & Bass","UK Bass","Electro","Hip Hop","Dub & Latin","Downtempo"]},{
+"key":"Parameter 2",
+"value":["Peak Time","Deep Techno","Dub Techno","Minimal","Acid Techno","Detroit","Hypnotic","Raw Broken","Classic House","Deep House","Tech House","Afro House","Jackin House","Progressive","Disco House","Uplifting","Psytrance","Goa","Tech Trance","Hard Trance","Hard Techno","Hardtek","Tribe","Hardstyle","Gabber","Acidcore","Two-Step DnB","Liquid","Jungle","Neurofunk","Halftime","Breakbeat","Big Beat","2-Step Garage","4x4 Garage","Dubstep","Future Garage","Grime","Footwork","Electro","Electroclash","EBM","Industrial","Synthwave","IDM","Boom Bap","Lo-Fi","Trap","Drill","Phonk","Dub","Dancehall","Reggaeton","Baile Funk","Amapiano","Trip Hop","Chillout","Ambient","Slow Tribal"]},{
+"key":"Parameter 19",
+"value":["Off","On"]},{
+"key":"Parameter 20",
+"value":["Off","On"]},{
+"key":"Parameter 21",
+"value":["Off","On"]},{
+"key":"Parameter 22",
+"value":["Off","On"]},{
+"key":"Parameter 23",
+"value":["Off","On"]},{
+"key":"Parameter 24",
+"value":["Off","On"]},{
+"key":"Parameter 25",
+"value":["Off","On"]},{
+"key":"Parameter 26",
+"value":["Off","On"]},{
+"key":"Parameter 27",
+"value":["Off","On"]},{
+"key":"Parameter 28",
+"value":["Off","On"]},{
+"key":"Parameter 29",
+"value":["Off","On"]},{
+"key":"Parameter 30",
+"value":["Bar 1","Bar 2","Bar 3","Bar 4"]},{
+"key":"Parameter 31",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 32",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 33",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 34",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 35",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 36",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 37",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 38",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 39",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 40",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 41",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 42",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 43",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 44",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 45",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 46",
+"value":["Off","Kick","Snare","Clap","HatC","HatO","Rim","Tom","Perc","Bass Short","Bass Long","Chord","Stab","Pad","Riser","FX","Crash","Ride","Rumble","Ghost Snr","808","Shaker","Tamb","Cowbell","Conga","Bongo","Clave","Tom Low","Tom High","Click","Vocal","Lead","Break Loop"]},{
+"key":"Parameter 47",
+"value":["Change","Keep"]},{
+"key":"Parameter 48",
+"value":["Change","Keep"]},{
+"key":"Parameter 49",
+"value":["Change","Keep"]},{
+"key":"Parameter 50",
+"value":["Change","Keep"]},{
+"key":"Parameter 51",
+"value":["Change","Keep"]},{
+"key":"Parameter 52",
+"value":["Change","Keep"]},{
+"key":"Parameter 53",
+"value":["Change","Keep"]},{
+"key":"Parameter 54",
+"value":["Change","Keep"]},{
+"key":"Parameter 55",
+"value":["Change","Keep"]},{
+"key":"Parameter 56",
+"value":["Change","Keep"]},{
+"key":"Parameter 57",
+"value":["Change","Keep"]},{
+"key":"Parameter 58",
+"value":["Change","Keep"]},{
+"key":"Parameter 59",
+"value":["Change","Keep"]},{
+"key":"Parameter 60",
+"value":["Change","Keep"]},{
+"key":"Parameter 61",
+"value":["Change","Keep"]},{
+"key":"Parameter 62",
+"value":["Change","Keep"]},{
+"key":"Parameter 63",
+"value":["Change","Keep"]},{
+"key":"Parameter 64",
+"value":["Change","Keep"]},{
+"key":"Parameter 65",
+"value":["Change","Keep"]},{
+"key":"Parameter 66",
+"value":["Change","Keep"]},{
+"key":"Parameter 67",
+"value":["Change","Keep"]},{
+"key":"Parameter 68",
+"value":["Change","Keep"]},{
+"key":"Parameter 69",
+"value":["Change","Keep"]},{
+"key":"Parameter 86",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 87",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 88",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 89",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 90",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 91",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 92",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 93",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 94",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 95",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 96",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 97",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 98",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 99",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 100",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 101",
+"value":["Ch 1","Ch 2","Ch 3","Ch 4","Ch 5","Ch 6","Ch 7","Ch 8","Ch 9","Ch 10","Ch 11","Ch 12","Ch 13","Ch 14","Ch 15","Ch 16"]},{
+"key":"Parameter 102",
+"value":["MAIN","VAR1","VAR2","BREAK1","BREAK2","FILL1","FILL2","Stopped"]}],
+"info":{
+"version":1,
+"type":"CompleteDescription"},
+"tabs":[{
+"version":1,
+"tabName":"GEN",
+"fnKeyIndex":0,
+"fnKeySubIndex":0,
+"componentDefinition":{
+"version":2,
+"actions":[],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":"Invalid"},
+"unfocussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":"Invalid"}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Category panel",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_value.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"84 6 324 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Cat Prev",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_prev_on.png",
+"offImage":"bg_prev.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 24",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 6 60 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Cat Next",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_next_on.png",
+"offImage":"bg_next.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 25",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"416 6 60 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Category",
+"type":"bgStyle",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 1"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"84 6 324 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Style panel",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_value.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"84 62 324 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Style Prev",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_prev_on.png",
+"offImage":"bg_prev.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 26",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 62 60 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Style Next",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_next_on.png",
+"offImage":"bg_next.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 27",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"416 62 60 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Style",
+"type":"bgStyle",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 2"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"84 62 324 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Generate",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_gen_on.png",
+"offImage":"bg_gen.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 19",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 120 220 62"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Undo",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_undo_on.png",
+"offImage":"bg_undo.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 20",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"244 120 112 62"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Export MIDI",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_export_on.png",
+"offImage":"bg_export.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 21",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"364 120 112 62"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"message",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":24.0},
+"colour":"ff4ce06a",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 105"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"20 183 452 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"playing",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_playing.png",
+"numFrames":8,
+"handleName":"Parameter 102"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"422 216 54 398"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"MAIN",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_s_MAIN_on.png",
+"offImage":"bg_s_MAIN.png",
+"buttonId":0,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 216 200 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep MAIN",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep2.png",
+"offImage":"bg_change2.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 63",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"224 216 190 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"VAR1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_s_VAR1_on.png",
+"offImage":"bg_s_VAR1.png",
+"buttonId":1,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 274 200 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep VAR1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep2.png",
+"offImage":"bg_change2.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 64",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"224 274 190 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"VAR2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_s_VAR2_on.png",
+"offImage":"bg_s_VAR2.png",
+"buttonId":2,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 332 200 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep VAR2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep2.png",
+"offImage":"bg_change2.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 65",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"224 332 190 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"BREAK1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_s_BREAK1_on.png",
+"offImage":"bg_s_BREAK1.png",
+"buttonId":3,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 390 200 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep BREAK1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep2.png",
+"offImage":"bg_change2.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 66",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"224 390 190 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"BREAK2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_s_BREAK2_on.png",
+"offImage":"bg_s_BREAK2.png",
+"buttonId":4,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 448 200 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep BREAK2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep2.png",
+"offImage":"bg_change2.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 67",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"224 448 190 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"FILL1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_s_FILL1_on.png",
+"offImage":"bg_s_FILL1.png",
+"buttonId":5,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 506 200 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep FILL1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep2.png",
+"offImage":"bg_change2.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 68",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"224 506 190 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"FILL2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_s_FILL2_on.png",
+"offImage":"bg_s_FILL2.png",
+"buttonId":6,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 564 200 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep FILL2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep2.png",
+"offImage":"bg_change2.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 69",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"224 564 190 50"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 01",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad01.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"492 473 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 01",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 31"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"500 509 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 01",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 47",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"500 561 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 02",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad02.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"689 473 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 02",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 32"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"697 509 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 02",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 48",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"697 561 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 03",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad03.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"886 473 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 03",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 33"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"894 509 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 03",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 49",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"894 561 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 04",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad04.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1083 473 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 04",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 34"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1091 509 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 04",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 50",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1091 561 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 05",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad05.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"492 318 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 05",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 35"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"500 354 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 05",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 51",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"500 406 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 06",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad06.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"689 318 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 06",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 36"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"697 354 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 06",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 52",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"697 406 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 07",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad07.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"886 318 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 07",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 37"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"894 354 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 07",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 53",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"894 406 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 08",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad08.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1083 318 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 08",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 38"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1091 354 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 08",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 54",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1091 406 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 09",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad09.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"492 163 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 09",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 39"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"500 199 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 09",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 55",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"500 251 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 10",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad10.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"689 163 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 10",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 40"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"697 199 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 10",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 56",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"697 251 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 11",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad11.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"886 163 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 11",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 41"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"894 199 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 11",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 57",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"894 251 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 12",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad12.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1083 163 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 12",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 42"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1091 199 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 12",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 58",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1091 251 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 13",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad13.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"492 8 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 13",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 43"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"500 44 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 13",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 59",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"500 96 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 14",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad14.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"689 8 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 14",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 44"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"697 44 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 14",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 60",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"697 96 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 15",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad15.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"886 8 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 15",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 45"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"894 44 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 15",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 61",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"894 96 173 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 16",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_pad16.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1083 8 189 147"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Inst 16",
+"type":"bgInst",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 46"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1091 44 173 48"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Keep 16",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_keep.png",
+"offImage":"bg_change.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"Parameter 62",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1091 96 173 52"}}]},
+"qlinkBoundsData":["489 5 786 153","489 160 786 153","489 315 786 153","489 470 786 153"]},{
+"version":1,
+"tabName":"PATTERN",
+"fnKeyIndex":1,
+"fnKeySubIndex":0,
+"componentDefinition":{
+"version":2,
+"actions":[],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":"Invalid"},
+"unfocussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":"Invalid"}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"MAIN",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_t_MAIN_on.png",
+"offImage":"bg_t_MAIN.png",
+"buttonId":0,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 6 112 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"VAR1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_t_VAR1_on.png",
+"offImage":"bg_t_VAR1.png",
+"buttonId":1,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"134 6 112 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"VAR2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_t_VAR2_on.png",
+"offImage":"bg_t_VAR2.png",
+"buttonId":2,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"252 6 112 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"BREAK1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_t_BREAK1_on.png",
+"offImage":"bg_t_BREAK1.png",
+"buttonId":3,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"370 6 112 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"BREAK2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_t_BREAK2_on.png",
+"offImage":"bg_t_BREAK2.png",
+"buttonId":4,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"488 6 112 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"FILL1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_t_FILL1_on.png",
+"offImage":"bg_t_FILL1.png",
+"buttonId":5,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"606 6 112 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"FILL2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_t_FILL2_on.png",
+"offImage":"bg_t_FILL2.png",
+"buttonId":6,
+"numButtonsInGroup":7,
+"handleName":"Parameter 11",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"724 6 112 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"bar 1",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_b1_on.png",
+"offImage":"bg_b1.png",
+"buttonId":0,
+"numButtonsInGroup":4,
+"handleName":"Parameter 30",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"858 6 58 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"bar 2",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_b2_on.png",
+"offImage":"bg_b2.png",
+"buttonId":1,
+"numButtonsInGroup":4,
+"handleName":"Parameter 30",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"924 6 58 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"bar 3",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_b3_on.png",
+"offImage":"bg_b3.png",
+"buttonId":2,
+"numButtonsInGroup":4,
+"handleName":"Parameter 30",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"990 6 58 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"bar 4",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_b4_on.png",
+"offImage":"bg_b4.png",
+"buttonId":3,
+"numButtonsInGroup":4,
+"handleName":"Parameter 30",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1056 6 58 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Generate",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_gen2_on.png",
+"offImage":"bg_gen2.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 19",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1138 6 126 52"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"head",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_head.png",
+"numFrames":17,
+"handleName":"Parameter 103"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 66 1056 16"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"numbers",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_nums.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"4 86 40 528"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 01",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 31"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 86 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g01 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 106"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 86 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g01 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 107"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 86 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g01 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 108"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 86 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g01 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 109"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 86 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 02",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 32"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 119 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g02 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 110"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 119 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g02 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 111"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 119 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g02 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 112"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 119 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g02 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 113"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 119 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 03",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 33"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 152 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g03 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 114"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 152 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g03 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 115"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 152 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g03 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 116"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 152 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g03 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 117"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 152 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 04",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 34"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 185 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g04 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 118"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 185 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g04 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 119"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 185 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g04 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 120"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 185 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g04 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 121"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 185 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 05",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 35"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 218 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g05 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 122"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 218 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g05 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 123"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 218 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g05 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 124"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 218 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g05 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 125"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 218 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 06",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 36"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 251 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g06 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 126"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 251 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g06 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 127"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 251 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g06 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 128"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 251 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g06 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 129"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 251 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 07",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 37"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 284 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g07 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 130"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 284 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g07 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 131"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 284 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g07 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 132"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 284 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g07 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 133"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 284 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 08",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 38"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 317 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g08 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 134"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 317 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g08 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 135"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 317 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g08 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 136"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 317 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g08 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 137"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 317 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 09",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 39"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 350 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g09 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 138"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 350 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g09 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 139"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 350 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g09 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 140"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 350 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g09 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 141"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 350 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 10",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 40"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 383 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g10 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 142"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 383 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g10 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 143"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 383 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g10 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 144"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 383 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g10 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 145"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 383 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 11",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 41"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 416 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g11 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 146"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 416 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g11 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 147"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 416 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g11 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 148"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 416 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g11 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 149"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 416 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 12",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 42"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 449 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g12 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 150"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 449 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g12 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 151"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 449 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g12 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 152"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 449 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g12 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 153"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 449 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 13",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 43"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 482 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g13 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 154"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 482 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g13 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 155"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 482 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g13 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 156"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 482 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g13 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 157"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 482 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 14",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 44"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 515 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g14 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 158"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 515 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g14 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 159"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 515 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g14 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 160"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 515 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g14 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 161"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 515 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 15",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 45"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 548 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g15 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 162"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 548 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g15 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 163"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 548 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g15 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 164"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 548 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g15 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 165"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 548 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"name 16",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":26.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 46"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"54 581 144 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g16 0",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 166"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 581 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g16 1",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 167"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"464 581 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g16 2",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 168"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"728 581 264 32"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"g16 3",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"FilmStrip",
+"colour":"0",
+"image":"bg_grid.png",
+"numFrames":81,
+"handleName":"Parameter 169"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"992 581 264 32"}}]},
+"qlinkBoundsData":[]},{
+"version":1,
+"tabName":"PLAY",
+"fnKeyIndex":2,
+"fnKeySubIndex":0,
+"componentDefinition":{
+"version":2,
+"actions":[],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":""}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Density",
+"type":"knobBi",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 3"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"23 45 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Random",
+"type":"knobUni",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 4"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"343 45 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Variation",
+"type":"knobUni",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 5"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"663 45 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Bars",
+"type":"radio3",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 6"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"983 45 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Bars seg 0",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"1"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 6"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"998 89 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Bars seg 1",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"2"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 6"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1083 89 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Bars seg 2",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"4"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 6"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1168 89 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Bars seg 0 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":0,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 6"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"998 89 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Bars seg 1 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":1,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 6"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1083 89 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Bars seg 2 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":2,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 6"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1168 89 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Swing",
+"type":"knobUni",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 7"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"23 196 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Hum Vel",
+"type":"knobUni",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 8"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"343 196 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Hum Time",
+"type":"knobUni",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 9"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"663 196 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Vel Level",
+"type":"knobUni",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 10"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"983 196 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Section",
+"type":"knobUni",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 11"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"23 346 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Change At",
+"type":"radio3",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 12"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"343 346 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Change At seg 0",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"Now"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 12"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"358 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Change At seg 1",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"Beat"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 12"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"443 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Change At seg 2",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"Bar"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 12"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"528 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Change At seg 0 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":0,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 12"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"358 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Change At seg 1 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":1,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 12"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"443 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Change At seg 2 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":2,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 12"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"528 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Auto Fill",
+"type":"knobUni",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 13"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"663 346 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Fill Type",
+"type":"radio3",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 14"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"983 346 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Fill Type seg 0",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"FILL1"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 14"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"998 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Fill Type seg 1",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"FILL2"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 14"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1083 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Fill Type seg 2",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"Both"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 14"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1168 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Fill Type seg 0 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":0,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 14"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"998 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Fill Type seg 1 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":1,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 14"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1083 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Fill Type seg 2 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":2,
+"numButtonsInGroup":3,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 14"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1168 390 77 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"MIDI Play",
+"type":"toggle",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 15"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"983 497 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Style Kit",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_kit_on.png",
+"offImage":"bg_kit.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 23",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"42 515 240 72"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"All Change",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_allc_on.png",
+"offImage":"bg_allc.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 28",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"362 515 240 72"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"All Keep",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_allk_on.png",
+"offImage":"bg_allk.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 29",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"682 515 240 72"}}]},
+"qlinkBoundsData":["13 35 1258 127","13 186 1258 127","13 336 1258 127","973 487 298 127"]},{
+"version":1,
+"tabName":"NOTES",
+"fnKeyIndex":3,
+"fnKeySubIndex":0,
+"componentDefinition":{
+"version":2,
+"actions":[],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":"Invalid"},
+"unfocussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":"Invalid"}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 01",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid01.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 470 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 01",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 31"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"72 476 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 01",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 70"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"24 536 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 01",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 86"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 536 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 02",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid02.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"330 470 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 02",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 32"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"386 476 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 02",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 71"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"338 536 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 02",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 87"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"514 536 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 03",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid03.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"644 470 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 03",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 33"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"700 476 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 03",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 72"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"652 536 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 03",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 88"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"828 536 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 04",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid04.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"958 470 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 04",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 34"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1014 476 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 04",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 73"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"966 536 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 04",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 89"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1142 536 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 05",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid05.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 316 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 05",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 35"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"72 322 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 05",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 74"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"24 382 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 05",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 90"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 382 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 06",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid06.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"330 316 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 06",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 36"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"386 322 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 06",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 75"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"338 382 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 06",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 91"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"514 382 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 07",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid07.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"644 316 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 07",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 37"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"700 322 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 07",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 76"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"652 382 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 07",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 92"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"828 382 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 08",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid08.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"958 316 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 08",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 38"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1014 322 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 08",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 77"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"966 382 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 08",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 93"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1142 382 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 09",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid09.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 162 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 09",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 39"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"72 168 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 09",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 78"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"24 228 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 09",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 94"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 228 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 10",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid10.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"330 162 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 10",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 40"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"386 168 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 10",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 79"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"338 228 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 10",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 95"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"514 228 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 11",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid11.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"644 162 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 11",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 41"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"700 168 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 11",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 80"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"652 228 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 11",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 96"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"828 228 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 12",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid12.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"958 162 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 12",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 42"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1014 168 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 12",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 81"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"966 228 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 12",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 97"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1142 228 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 13",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid13.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 8 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 13",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 43"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"72 14 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 13",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 82"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"24 74 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 13",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 98"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 74 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 14",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid14.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"330 8 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 14",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 44"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"386 14 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 14",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 83"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"338 74 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 14",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 99"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"514 74 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 15",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid15.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"644 8 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 15",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 45"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"700 14 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 15",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 84"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"652 74 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 15",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 100"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"828 74 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 16",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid16.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"958 8 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 16",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 46"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1014 14 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 16",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 85"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"966 74 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 16",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 101"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1142 74 112 60"}}]},
+"qlinkBoundsData":["12 5 1256 150","12 159 1256 150","12 313 1256 150","12 467 1256 150"]},{
+"version":1,
+"tabName":"CHANNELS",
+"fnKeyIndex":3,
+"fnKeySubIndex":1,
+"componentDefinition":{
+"version":2,
+"actions":[],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":"Invalid"},
+"unfocussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":"Invalid"}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 01",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid01.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 470 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 01",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 31"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"72 476 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 01",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 70"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"24 536 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 01",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 86"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 536 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 02",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid02.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"330 470 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 02",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 32"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"386 476 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 02",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 71"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"338 536 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 02",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 87"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"514 536 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 03",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid03.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"644 470 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 03",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 33"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"700 476 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 03",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 72"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"652 536 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 03",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 88"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"828 536 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 04",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid04.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"958 470 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 04",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 34"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1014 476 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 04",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 73"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"966 536 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 04",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 89"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1142 536 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 05",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid05.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 316 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 05",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 35"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"72 322 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 05",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 74"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"24 382 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 05",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 90"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 382 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 06",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid06.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"330 316 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 06",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 36"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"386 322 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 06",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 75"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"338 382 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 06",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 91"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"514 382 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 07",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid07.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"644 316 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 07",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 37"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"700 322 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 07",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 76"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"652 382 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 07",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 92"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"828 382 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 08",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid08.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"958 316 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 08",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 38"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1014 322 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 08",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 77"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"966 382 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 08",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 93"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1142 382 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 09",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid09.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 162 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 09",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 39"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"72 168 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 09",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 78"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"24 228 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 09",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 94"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 228 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 10",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid10.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"330 162 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 10",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 40"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"386 168 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 10",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 79"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"338 228 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 10",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 95"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"514 228 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 11",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid11.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"644 162 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 11",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 41"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"700 168 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 11",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 80"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"652 228 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 11",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 96"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"828 228 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 12",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid12.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"958 162 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 12",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 42"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1014 168 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 12",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 81"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"966 228 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 12",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 97"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1142 228 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 13",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid13.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"16 8 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 13",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 43"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"72 14 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 13",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 82"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"24 74 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 13",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 98"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"200 74 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 14",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid14.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"330 8 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 14",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 44"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"386 14 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 14",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 83"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"338 74 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 14",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 99"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"514 74 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 15",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid15.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"644 8 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 15",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 45"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"700 14 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 15",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 84"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"652 74 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 15",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 100"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"828 74 112 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"pad 16",
+"type":"Image",
+"data":{
+"version":2,
+"imageType":"Regular",
+"colour":"0",
+"image":"bg_mid16.png"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"958 8 306 144"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"inst 16",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffa8a8ae",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 46"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1014 14 240 40"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note 16",
+"type":"bgNote",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 85"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"966 74 168 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Channel 16",
+"type":"bgChan",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 101"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1142 74 112 60"}}]},
+"qlinkBoundsData":["12 5 1256 150","12 159 1256 150","12 313 1256 150","12 467 1256 150"]},{
+"version":1,
+"tabName":"SETUP",
+"fnKeyIndex":4,
+"fnKeySubIndex":0,
+"componentDefinition":{
+"version":2,
+"actions":[],
+"backgroundData":{
+"version":1,
+"focussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":""},
+"unfocussed":{
+"version":1,
+"colour":"ff1e1d1e",
+"image":""}},
+"ignoreMousePresses":false,
+"disableCoarseDataWheel":false,
+"componentsData":[{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Note Map",
+"type":"knobUni",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 18"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"23 45 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Export As",
+"type":"radio2",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 17"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"663 45 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Export As seg 0",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"Grid"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 17"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"678 89 120 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Export As seg 1",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":22.0},
+"colour":"ffffffff",
+"justification":"horizontallyCentred verticallyCentred",
+"case":"Original"},
+"type":"Text",
+"handleName":"Data",
+"text":"Swing"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 17"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"806 89 120 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Export As seg 0 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":0,
+"numButtonsInGroup":2,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 17"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"678 89 120 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Export As seg 1 tap",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"hit_area.png",
+"offImage":"hit_area.png",
+"buttonId":1,
+"numButtonsInGroup":2,
+"handleName":"Data",
+"gestureBehaviour":"Instant"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 17"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"806 89 120 56"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Advance",
+"type":"knobUni",
+"data":{
+"version":1,
+"handleName":"Data"}},
+"handle remapping":{
+"version":1,
+"map":[{
+"key":"Data",
+"value":"Parameter 16"}]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Hide",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"23 196 278 107"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Apply Map",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_map_on.png",
+"offImage":"bg_map.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 22",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"362 63 240 72"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"Export MIDI",
+"type":"Button",
+"data":{
+"version":2,
+"onImage":"bg_exp_on.png",
+"offImage":"bg_exp.png",
+"buttonId":1,
+"numButtonsInGroup":1,
+"handleName":"ResetOnGestureEnd/Parameter 21",
+"gestureBehaviour":"Hold"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"Yes",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"1002 63 240 72"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"port",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ff4ce06a",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 104"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"362 216 560 60"}},{
+"version":2,
+"componentData":{
+"version":1,
+"name":"message",
+"type":"Label",
+"data":{
+"version":1,
+"textStyle":{
+"version":1,
+"font":{
+"version":1,
+"name":"Titillium Web",
+"style":"Regular",
+"height":30.0},
+"colour":"ffffffff",
+"justification":"left verticallyCentred",
+"case":"Original"},
+"type":"Value",
+"handleName":"Parameter 105"}},
+"handle remapping":{
+"version":1,
+"map":[]},
+"bounds":{
+"version":1,
+"acceptsHWFocus":"No",
+"showWhenDataModelInvalid":"Show",
+"whenVisible":"Always",
+"boundsType":"Absolute",
+"bounds":"33 366 900 60"}}]},
+"qlinkBoundsData":["13 35 938 127","13 186 298 127"]}]}}

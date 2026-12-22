@@ -1,0 +1,29 @@
+{
+  "name": "MPCbeatGen",
+  "manufacturer": "transistor2441",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "TzbG",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "MPCbeatGen",
+  "knobs": [
+    { "parameter": 2, "label": "Style" },
+    { "parameter": 11, "label": "Section" },
+    { "parameter": 3, "label": "Density" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 19, "label": "Generate" },
+    { "parameter": 13, "label": "Fill" },
+    { "parameter": 7, "label": "Swing" }
+  ],
+  "file32": "VST/mpcbeatgen-arm32.so",
+  "file64": "VST/mpcbeatgen-arm64.so",
+  "description": "Rhythm generator for up to 16 instruments, made for MPCtakt: 59 styles in 10 categories, MAIN / VAR / BREAK / FILL lines, Keep or Change per pad and per line, played on its own MIDI port 'MPCbeatGen' in time with the MPC, and exported as .mid files. Insert effect: the audio goes through untouched.",
+  "author": "transistor2441",
+  "url": "https://github.com/transistor2441/MPCbeatGen",
+  "license": "MIT"
+}

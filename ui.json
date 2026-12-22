@@ -1,0 +1,14 @@
+{
+  "kit": "mpc-red",
+  "qlinkGroups": "rows",
+  "pages": [
+    { "name": "PLAY", "controls": [
+      { "param": "Density", "widget": "knob" }, { "param": "Random", "widget": "knob" }, { "param": "Variation", "widget": "knob" }, { "param": "Bars", "widget": "switch", "overlay": "knob" },
+      { "param": "Swing", "widget": "knob" }, { "param": "Hum Vel", "widget": "knob" }, { "param": "Hum Time", "widget": "knob" }, { "param": "Vel Level", "widget": "knob" },
+      { "param": "Section", "widget": "knob" }, { "param": "Change At", "widget": "switch", "overlay": "knob" }, { "param": "Auto Fill", "widget": "knob" }, { "param": "Fill Type", "widget": "switch", "overlay": "knob" },
+      "empty", "empty", "empty", { "param": "MIDI Play", "widget": "switch", "overlay": "knob" } ] },
+    { "name": "SETUP", "controls": [
+      { "param": "Note Map", "widget": "knob" }, "empty", { "param": "Export As", "widget": "switch", "overlay": "knob" }, "empty",
+      { "param": "Advance", "widget": "knob" }, "empty", "empty", "empty" ] }
+  ]
+}
